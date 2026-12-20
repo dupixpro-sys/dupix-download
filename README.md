@@ -18,7 +18,7 @@ This page covers downloading, installing, the security warnings you'll see on fi
 6. [Windows security warnings and how to get past them](#6-windows-security-warnings-and-how-to-get-past-them)
 7. [Why these warnings appear, and is Dupix safe?](#7-why-these-warnings-appear-and-is-dupix-safe)
 8. [First start: your licence key](#8-first-start-your-licence-key)
-9. [Free trial, beta and buying](#9-free-trial-beta-and-buying)
+9. [Free trial and buying](#9-free-trial-and-buying)
 10. [AI levels](#10-ai-levels)
 11. [Moving to a new computer](#11-moving-to-a-new-computer)
 12. [Updating Dupix](#12-updating-dupix)
@@ -170,7 +170,7 @@ If an administrator manages the PC, installation may be blocked entirely. Ask yo
 
 ## 7. Why these warnings appear, and is Dupix safe?
 
-Apple and Microsoft show these warnings for any app that hasn't joined their paid developer programmes. Signing with Apple costs US$99 a year, and a Windows code-signing certificate costs about as much again. During the beta we chose to keep that cost out of your price. The warnings don't mean anything was found wrong with Dupix. They mean Apple and Microsoft haven't registered who made it.
+Apple and Microsoft show these warnings for any app that hasn't joined their paid developer programmes. Signing with Apple costs US$99 a year, and a Windows code-signing certificate costs about as much again. We chose to keep that cost out of your price. The warnings don't mean anything was found wrong with Dupix. They mean Apple and Microsoft haven't registered who made it.
 
 What we do to keep it safe:
 
@@ -195,12 +195,12 @@ We plan to register with Apple and Microsoft as Dupix grows. When we do, these w
 
 That's it. There's no sign-in inside the app. Keep your key to yourself: it works on one computer at a time.
 
-## 9. Free trial, beta and buying
+## 9. Free trial and buying
 
-- **Open beta:** Dupix works and is for sale. We're still improving it with photographers' feedback, and updates are free.
+- **Updates:** we keep improving Dupix with photographers' feedback, and updates are free.
 - **Free trial:** 7 days with every feature and no photo limit. No card needed. The trial starts when you create your account.
 - **After the trial:** your photos, results and review folders stay exactly as they are. Dupix stops culling new folders until you buy.
-- **Price:** ₹1,599 once for a licence on one computer. It never expires and nothing renews. Pay with UPI, card or netbanking through Razorpay. No GST is charged. During the beta all prices are in rupees.
+- **Price:** ₹1,599 once for a licence on one computer. It never expires and nothing renews. Pay with UPI, card or netbanking through Razorpay. No GST is charged. All prices are in rupees.
 - **To buy:** in Dupix click **Buy licence** (top right), or sign in at dupix.in. After paying, click **Check again** in Dupix, or wait for its next check.
 - **Refund:** full refund within 7 days of paying. Email dupixpro@gmail.com from your account's email address. No reason needed.
 
